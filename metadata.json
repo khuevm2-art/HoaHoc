@@ -1,0 +1,6 @@
+{
+  "name": "STUDY HUB – Nền tảng Ôn tập Thông minh Hóa học 12",
+  "description": "Hệ thống quản lý học tập, ôn tập lý thuyết, kiểm tra và đánh giá năng lực môn Hóa học 12 theo 4 cấp độ nhận thức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
